@@ -1,0 +1,5 @@
+Geometri motoru: OpenCascade (LGPL-2.1, replicad-opencascadejs 1.2.1) ve replicad 1.2.2 (MIT). https://github.com/sgenoud/replicad
+3B görüntü: three.js 0.188.0 (MIT). https://github.com/mrdoob/three.js
+Yazı: opentype.js 2.0.2 (MIT) ve DejaVu Sans Bold (Bitstream Vera / DejaVu lisansı). https://dejavu-fonts.github.io
+3Dconnexion: 3DconnexionJS bu pakette yoktur; kullanıcı lisansı kabul ederse npm paketinden yüklenir.
+clip.js: polygon-clipping (MIT). https://github.com/mfogel/polygon-clipping
